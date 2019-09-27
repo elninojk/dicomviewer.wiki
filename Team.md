@@ -7,6 +7,6 @@ Team Members
 * RAJA VISHNU
 
 Mentors
-Gayathri Vinayan
-Jeril Kuruvila
+* Gayathri Vinayan
+* Jeril Kuruvila
 
