@@ -3,7 +3,7 @@
 * The structural design patterns simplifies the structure by identifying the relationships.
 * These patterns focus on, how the classes inherit from each other and how they are composed from other classes.
 
-## Proxy pattern
+# Proxy pattern
 *  provides the control for accessing original object.
 * we can perform many operations like hiding the information of original object, on demand loading etc.
 ### Benefits
